@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+/* Tema claro */
+
+:root[data-theme="light"] {
+  --bg: #f2f5f9; /* fundo da página */
+  --bg2: rgb(242, 245, 249); /* fundo da página 2 */
+  --surface: #ffffff; /* cartões */
+  --ink: #0e1a2b; /* texto principal */
+  --muted: #55657a; /* texto secundário */
+  --line: #d5dde8; /* bordas */
+  --accent: #1f5fff; /* azul de destaque (botões, links) */
+  --accent-ink: #ffffff; /* texto sobre o azul */
+  --highlight: #f0a500; /* amarelo, usado no foco do teclado */
+
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --bgImage:
+    linear-gradient(
+      to right,
+      rgba(from var(--bg2) r g b / 100%),
+      rgba(from var(--bg2) r g b / 95%),
+      rgba(from var(--bg2) r g b / 90%),
+      rgba(from var(--bg2) r g b / 65%),
+      rgba(from var(--bg2) r g b / 30%),
+      rgba(from var(--bg2) r g b / 30%),
+      rgba(from var(--bg2) r g b / 10%)
+    ),
+    url("./heroBanner.jpg");
+
+  --prontoColor: #047857;
+  --prontoBG: #d1fae5;
+
+  --andamentoColor: #b45309;
+  --andamentoBG: #fef3c7;
+
+  --habBlocoSpan: color-mix(in srgb, var(--muted), black 25%);
+}
+
+/* Tema escuro */
+:root {
+  --bg: #0b1220; /* fundo da página */
+  --bg2: rgb(11, 18, 32); /* fundo da página 2 */
+  --surface: #121c2e; /* cartões */
+  --ink: #e8eef7; /* texto principal */
+  --muted: #93a3b8; /* texto secundário */
+  --line: #243350; /* bordas */
+  --accent: #6c9bff; /* azul de destaque (botões, links) */
+  --accent-ink: #0b1220; /* texto sobre o azul */
+  --highlight: #ffc247; /* amarelo, usado no foco do teclado */
+
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --bgImage:
+    linear-gradient(
+      to right,
+      rgba(from var(--bg2) r g b / 100%),
+      rgba(from var(--bg2) r g b / 95%),
+      rgba(from var(--bg2) r g b / 90%),
+      rgba(from var(--bg2) r g b / 90%),
+      rgba(from var(--bg2) r g b / 80%),
+      rgba(from var(--bg2) r g b / 30%),
+      rgba(from var(--bg2) r g b / 10%)
+    ),
+    url("./heroBanner.jpg");
+
+  --prontoColor: #6ee7b7;
+  --prontoBG: #153a2b;
+
+  --andamentoColor: #fcd34d;
+  --andamentoBG: #3d2e14;
+
+  --habBlocoSpan: color-mix(in srgb, var(--muted), white 40%);
+}
+
+html,
+body {
+  font-size: 10px;
+  font-family: var(--font-body);
+  color: var(--muted);
+  background-color: var(--bg);
+  scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  color: var(--ink);
+  line-height: 1.1;
+}
+
+.sobre-titulo {
+  display: inline-block;
+  font-size: 1.5rem;
+  font-family: var(--font-mono);
+  letter-spacing: 2px;
+  color: var(--accent);
+  margin-bottom: 1.2rem;
+}
+
+.titulo-principal {
+  font-size: 7rem;
+}
+
+.titulo-secundario {
+  font-size: 4rem;
+  margin-bottom: 2.6rem;
+}
+
+.titulo-terciario {
+  font-size: 2rem;
+}
+
+.paragrafo {
+  font-size: 2rem;
+  color: var(--muted);
+}
+
+.container {
+  width: 100%;
+  max-width: 110rem;
+  min-width: 0;
+  margin: 0 auto;
+}
+
+.grid--3-cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.6rem;
+}
+
+.infos-bloco {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1.8rem 1.4rem;
+}
+
+.infos-tipo {
+  display: inline-block;
+  font-size: 1.4rem;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  align-self: self-start;
+}
+
+.infos-texto {
+  font-size: 1.6rem;
+  color: var(--muted);
+}
